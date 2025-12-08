@@ -13,6 +13,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
   ]);
 
   if (!invoice) {
+    console.log("No such invoice found.");
     notFound();
   }
 
